@@ -1,0 +1,21 @@
+{
+  "name": "lemma-wallet",
+  "version": "0.1.0",
+  "description": "Lemma browser wallet extension — safety score display, approval manager, account abstraction",
+  "scripts": {
+    "build": "webpack --config webpack.config.js",
+    "dev": "webpack --config webpack.config.js --watch",
+    "test": "jest"
+  },
+  "dependencies": {
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/react": "^18.0.0",
+    "@types/chrome": "^0.0.260",
+    "webpack": "^5.0.0",
+    "ts-loader": "^9.0.0"
+  }
+}
